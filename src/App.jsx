@@ -1,15 +1,11 @@
-
-import './App.css'
-import { usePosts } from './hooks/usePost';
-import { Link } from "react-router-dom";
-
 function App() {
-  const { posts, loading, error } = usePosts();
-
   return (
-    <></>
-
-  )
+    <div className="h-screen bg-green-500 flex items-center justify-center">
+      <h1 className="text-4xl font-bold text-white">
+        Tailwind is FINALLY working 🚀
+      </h1>
+    </div>
+  );
 }
 
-export default App
+export default App;

@@ -1,18 +1,19 @@
-import App from "../App";
-import PostDetails from "../pages/PostDetails";
+import { createBrowserRouter } from "react-router-dom";
 import Posts from "../pages/Posts";
+import PostDetails from "../pages/PostDetails";
+import CreatePostForm from "../forms/CreatePostForm";
 
-const { createBrowserRouter } = require("react-router-dom");
-
-const router=createBrowserRouter([{
-    path:"/",
-    element:<Posts/>
-},
-{
-    path:"/posts/:id",
-
-    element:<PostDetails/>
-   
-}
-
+export const router = createBrowserRouter([
+  {
+    path: "/",
+    element: <Posts />,
+  },
+  {
+    path: "/posts/:id",
+    element: <PostDetails />,
+  },
+  {
+    path: "/create-post",
+    element: <CreatePostForm />,
+  },
 ]);
